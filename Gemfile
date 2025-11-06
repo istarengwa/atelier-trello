@@ -63,6 +63,6 @@ group :test do
 end
 
 gem "dotenv-rails", "~> 3.1"
-gem "stripe", "~> 17.0"
+gem "stripe", "~> 17.2"
 gem "table_print", "~> 1.5"
 gem "faker", "~> 3.5"
